@@ -1,0 +1,306 @@
+﻿<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>João Victor | Portfólio</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    font-family:'Inter',sans-serif;
+    background:#fff;
+    color:#1d1d1f;
+}
+
+nav{
+    position:fixed;
+    top:0;
+    width:100%;
+    background:rgba(255,255,255,.8);
+    backdrop-filter:blur(20px);
+    z-index:1000;
+}
+
+.nav-container{
+    max-width:1200px;
+    margin:auto;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:20px;
+}
+
+.logo{
+    font-weight:700;
+    font-size:1.2rem;
+}
+
+.nav-links{
+    display:flex;
+    gap:30px;
+}
+
+.nav-links a{
+    text-decoration:none;
+    color:#1d1d1f;
+    transition:.3s;
+}
+
+.nav-links a:hover{
+    opacity:.6;
+}
+
+.hero{
+    height:100vh;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    padding:20px;
+}
+
+.hero h1{
+    font-size:clamp(3rem,8vw,7rem);
+    font-weight:700;
+    margin-bottom:20px;
+}
+
+.hero p{
+    font-size:1.4rem;
+    color:#6e6e73;
+    max-width:700px;
+}
+
+.hero-btn{
+    margin-top:40px;
+    padding:15px 30px;
+    border-radius:999px;
+    background:#0071e3;
+    color:white;
+    text-decoration:none;
+    transition:.3s;
+}
+
+.hero-btn:hover{
+    background:#0062c5;
+}
+
+.section{
+    max-width:1200px;
+    margin:auto;
+    padding:120px 20px;
+}
+
+.section-title{
+    font-size:3rem;
+    margin-bottom:60px;
+}
+
+.about{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:60px;
+    align-items:center;
+}
+
+.about img{
+    width:100%;
+    border-radius:30px;
+}
+
+.about p{
+    font-size:1.2rem;
+    line-height:1.8;
+    color:#6e6e73;
+}
+
+.projects{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(320px,1fr));
+    gap:30px;
+}
+
+.card{
+    background:#f5f5f7;
+    border-radius:30px;
+    overflow:hidden;
+    transition:.4s;
+}
+
+.card:hover{
+    transform:translateY(-10px);
+}
+
+.card img{
+    width:100%;
+    height:250px;
+    object-fit:cover;
+}
+
+.card-content{
+    padding:30px;
+}
+
+.card h3{
+    margin-bottom:10px;
+}
+
+.card p{
+    color:#6e6e73;
+}
+
+.contact{
+    text-align:center;
+}
+
+.contact h2{
+    font-size:4rem;
+    margin-bottom:20px;
+}
+
+.contact p{
+    color:#6e6e73;
+    margin-bottom:30px;
+}
+
+footer{
+    text-align:center;
+    padding:40px;
+    color:#86868b;
+    border-top:1px solid #eee;
+}
+
+@media(max-width:768px){
+
+.about{
+    grid-template-columns:1fr;
+}
+
+.nav-links{
+    display:none;
+}
+
+.contact h2{
+    font-size:2.5rem;
+}
+
+}
+</style>
+</head>
+<body>
+
+<nav>
+    <div class="nav-container">
+        <div class="logo">JV</div>
+
+        <div class="nav-links">
+            <a href="#sobre">Sobre</a>
+            <a href="#projetos">Projetos</a>
+            <a href="#contato">Contato</a>
+        </div>
+    </div>
+</nav>
+
+<section class="hero">
+
+    <h1>Olá, eu sou João Victor.</h1>
+
+    <p>
+        Produtor, roteirista e criador audiovisual.
+        Transformando ideias em experiências visuais.
+    </p>
+
+    <a href="#projetos" class="hero-btn">
+        Ver Projetos
+    </a>
+
+</section>
+
+<section class="section" id="sobre">
+
+    <h2 class="section-title">Sobre</h2>
+
+    <div class="about">
+
+        <img src="IMG_2781.jpg" alt="Foto">
+
+        <div>
+            <p>
+                Sou um criador audiovisual focado em criação,
+                narrativa e produção de conteúdo. Tenho experiência
+                com curtas-metragens, documentários, e
+                projetos experimentais.
+            </p>
+        </div>
+
+    </div>
+
+</section>
+
+<section class="section" id="projetos">
+
+    <h2 class="section-title">Projetos</h2>
+
+    <div class="projects">
+
+        <div class="card">
+            <img src="c01102ab-236d-45b9-aa58-56492f145a9a.png">
+            <div class="card-content">
+                <h3>Time Bom pra Cachorro!</h3>
+                <p>Um grupo de amigos são transformados em cachorros e, caso queiram voltar a serem humanos, terão que ganhar aquela que será a partida de futebol mais importante de suas vidas! .</p>
+            </div>
+        </div>
+
+        <div class="card">
+            <img src="b8348796-8898-4c8b-8b57-effc74d3d66b.jpg">
+            <div class="card-content">
+                <h3>Última Tentação</h3>
+                <p>Em um mundo onde excessos são incentivados a todo momento, um jovem trava uma batalha silenciosa para permanecer fiel aos seus princípios enquanto tenta descobrir quem realmente deseja ser.</p>
+            </div>
+        </div>
+
+        <div class="card">
+            <img src="d46fd6ee-255f-4c6e-9ead-36f63393c34c.png">
+            <div class="card-content">
+                <h3>Squigly Nigly & Scrounpoudinger: O Colapso da Realidade Elástica</h3>
+                <p>Após destruir acidentalmente a realidade, Squigly Nigly e Scrounpoudinger embarcam numa aventura insana para consertar o universo antes que tudo vire um completo absurdo.</p>
+            </div>
+        </div>
+
+    </div>
+
+</section>
+
+<section class="section contact" id="contato">
+
+    <h2>Vamos criar algo incrível.</h2>
+
+    <p>
+        Entre em contato para projetos, parcerias ou oportunidades.
+    </p>
+
+    <a href="mailto:joao13110721@gmail.com" class="hero-btn">
+        Entrar em Contato
+    </a>
+
+</section>
+
+<footer>
+    © 2026 João Victor. Todos os direitos reservados.
+</footer>
+
+</body>
+</html>
